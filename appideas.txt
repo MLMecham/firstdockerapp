@@ -1,0 +1,9 @@
+user login
+teams
+battles
+direct message tied to a battle id
+Spectating?
+Build random battle
+Build a trie for looking up many pokemon and their moves with autocomplete
+
+A feature when making teams that if there are already six members, you cannot add more

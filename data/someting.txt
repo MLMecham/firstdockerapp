@@ -1,0 +1,29 @@
+I also need an ability and a pokemon_ability table
+
+Ability List
+https://pokemondb.net/ability
+
+Ability CSV and more
+https://app.gigasheet.com/spreadsheet/pokemon-database-csv/6ad555ee_2922_43ff_b8dc_9cfe98876262
+
+Gen 9 attack list to scrape. 
+Add Effect Prock Chance to Attacks
+I will also need to scrape all pokemon who can learn each attack
+https://pokemondb.net/move/all
+
+A worse version that doesn't have effect prock chance for the attacks, but is useful
+https://www.kaggle.com/datasets/thiagoamancio/full-pokemons-and-moves-datasets?select=metadata_pokemon_moves.csv
+
+
+Item table: Just grab battle items and berries
+https://pokemondb.net/item/all
+
+Useful API that may have most the data
+PokeAPI
+https://pokeapi.co/
+
+I still need to clean the lookup tables.
+
+Another two tables I can use are the battles and the turn tables
+Battles will track the players in each battle, a battle id, and who won, maybe how long the battle took
+Turns will track each turn of every battle, specifically turn number, the moves used that turn, and damage in percent.
